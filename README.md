@@ -4,7 +4,7 @@ I'm Jeff, a gopher.
 
 #### 👷 Check out what I'm currently working on
 
-- [huacnlee/noop](https://github.com/huacnlee/noop) -  (1 week ago)
+- [huacnlee/noop](https://github.com/huacnlee/noop) - Your own AI team, so your day can be a no-op. (1 week ago)
 - [laojianzi/ghostty-monterey](https://github.com/laojianzi/ghostty-monterey) - build release for macOS monterey (version 12) (2 weeks ago)
 - [laojianzi/aster](https://github.com/laojianzi/aster) -  (1 month ago)
 - [magpie-community/plugins](https://github.com/magpie-community/plugins) - Community-maintained OpenCode provider plugins for coding-plan subscriptions (work in OpenCode and magpie) (1 month ago)
@@ -20,8 +20,8 @@ I'm Jeff, a gopher.
 
 #### 🔭 Latest releases I've contributed to
 
-- [huacnlee/noop](https://github.com/huacnlee/noop) ([v1.1.2](https://github.com/huacnlee/noop/releases/tag/v1.1.2), 1 day ago) - 
-- [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v0.11.0](https://github.com/longbridge/gpui-kit/releases/tag/v0.11.0), 1 week ago) - Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
+- [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v0.12.0](https://github.com/longbridge/gpui-kit/releases/tag/v0.12.0), today) - Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
+- [huacnlee/noop](https://github.com/huacnlee/noop) ([v1.1.3](https://github.com/huacnlee/noop/releases/tag/v1.1.3), today) - Your own AI team, so your day can be a no-op.
 - [laojianzi/ghostty-monterey](https://github.com/laojianzi/ghostty-monterey) ([v1.4.0-monterey.2](https://github.com/laojianzi/ghostty-monterey/releases/tag/v1.4.0-monterey.2), 2 weeks ago) - build release for macOS monterey (version 12)
 - [laojianzi/omarchy-hosts-plugin](https://github.com/laojianzi/omarchy-hosts-plugin) ([v1.0.1](https://github.com/laojianzi/omarchy-hosts-plugin/releases/tag/v1.0.1), 2 months ago) - Native, keyboard-first /etc/hosts profile manager for Omarchy 4
 - [laojianzi/openclaw-weixin-mirror](https://github.com/laojianzi/openclaw-weixin-mirror) ([2.1.6](https://github.com/laojianzi/openclaw-weixin-mirror/releases/tag/2.1.6), 8 months ago) - @tencent-weixin/openclaw-weixin mirror, with version diff and release note
