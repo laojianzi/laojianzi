@@ -8,7 +8,7 @@ I'm Jeff, a gopher.
 - [laojianzi/ghostty-monterey](https://github.com/laojianzi/ghostty-monterey) - build release for macOS monterey (version 12) (2 weeks ago)
 - [laojianzi/aster](https://github.com/laojianzi/aster) -  (1 month ago)
 - [magpie-community/plugins](https://github.com/magpie-community/plugins) - Community-maintained OpenCode provider plugins for coding-plan subscriptions (work in OpenCode and magpie) (1 month ago)
-- [laojianzi/omarchy-hosts-plugin](https://github.com/laojianzi/omarchy-hosts-plugin) - Native, keyboard-first /etc/hosts profile manager for Omarchy 4 (2 months ago)
+- [laojianzi/omarchy-hosts-plugin](https://github.com/laojianzi/omarchy-hosts-plugin) - Native, keyboard-first /etc/hosts profile manager for Omarchy 4 (3 months ago)
 
 #### 🌱 My latest projects
 
@@ -20,10 +20,10 @@ I'm Jeff, a gopher.
 
 #### 🔭 Latest releases I've contributed to
 
-- [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v0.12.0](https://github.com/longbridge/gpui-kit/releases/tag/v0.12.0), today) - Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
-- [huacnlee/noop](https://github.com/huacnlee/noop) ([v1.1.3](https://github.com/huacnlee/noop/releases/tag/v1.1.3), today) - Your own AI team, so your day can be a no-op.
+- [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v0.12.0](https://github.com/longbridge/gpui-kit/releases/tag/v0.12.0), 1 day ago) - Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
+- [huacnlee/noop](https://github.com/huacnlee/noop) ([v1.1.3](https://github.com/huacnlee/noop/releases/tag/v1.1.3), 1 day ago) - Your own AI team, so your day can be a no-op.
 - [laojianzi/ghostty-monterey](https://github.com/laojianzi/ghostty-monterey) ([v1.4.0-monterey.2](https://github.com/laojianzi/ghostty-monterey/releases/tag/v1.4.0-monterey.2), 2 weeks ago) - build release for macOS monterey (version 12)
-- [laojianzi/omarchy-hosts-plugin](https://github.com/laojianzi/omarchy-hosts-plugin) ([v1.0.1](https://github.com/laojianzi/omarchy-hosts-plugin/releases/tag/v1.0.1), 2 months ago) - Native, keyboard-first /etc/hosts profile manager for Omarchy 4
+- [laojianzi/omarchy-hosts-plugin](https://github.com/laojianzi/omarchy-hosts-plugin) ([v1.0.1](https://github.com/laojianzi/omarchy-hosts-plugin/releases/tag/v1.0.1), 3 months ago) - Native, keyboard-first /etc/hosts profile manager for Omarchy 4
 - [laojianzi/openclaw-weixin-mirror](https://github.com/laojianzi/openclaw-weixin-mirror) ([2.1.6](https://github.com/laojianzi/openclaw-weixin-mirror/releases/tag/2.1.6), 8 months ago) - @tencent-weixin/openclaw-weixin mirror, with version diff and release note
 
 #### 🔨 My recent Pull Requests
@@ -40,11 +40,11 @@ I'm Jeff, a gopher.
 
 #### ⭐ Recent Stars
 
-- [mattpocock/cookout](https://github.com/mattpocock/cookout) -  (4 days ago)
-- [yuchanns/MikuTV](https://github.com/yuchanns/MikuTV) - A native Apple TV video client built around an extensible plugin architecture. (4 days ago)
-- [maragudk/goqite](https://github.com/maragudk/goqite) - Go queue library built on SQLite and inspired by AWS SQS. (6 days ago)
+- [botiverse/bottega](https://github.com/botiverse/bottega) - An AI agent whose state lives in apps, not in its context: the context is a screen of app windows, rebuilt from them at will, so it never needs compressing. (today)
+- [mattpocock/cookout](https://github.com/mattpocock/cookout) -  (5 days ago)
+- [yuchanns/MikuTV](https://github.com/yuchanns/MikuTV) - A native Apple TV video client built around an extensible plugin architecture. (5 days ago)
+- [maragudk/goqite](https://github.com/maragudk/goqite) - Go queue library built on SQLite and inspired by AWS SQS. (1 week ago)
 - [paperclipai/paperclip](https://github.com/paperclipai/paperclip) - The open-source app everyone uses to manage agents at work (1 week ago)
-- [rivet-dev/rivet](https://github.com/rivet-dev/rivet) - The orchestrator for agentic workloads. A fast, high-density and scalable orchestrator for every workload an agent needs. (1 week ago)
 
 #### 👯 Check out some of my recent followers
 
