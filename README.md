@@ -5,7 +5,7 @@ I'm Jeff, a gopher.
 #### 👷 Check out what I'm currently working on
 
 - [huacnlee/noop](https://github.com/huacnlee/noop) - Your own AI team, so your day can be a no-op. (2 weeks ago)
-- [laojianzi/ghostty-monterey](https://github.com/laojianzi/ghostty-monterey) - build release for macOS monterey (version 12) (2 weeks ago)
+- [laojianzi/ghostty-monterey](https://github.com/laojianzi/ghostty-monterey) - build release for macOS monterey (version 12) (3 weeks ago)
 - [laojianzi/aster](https://github.com/laojianzi/aster) -  (1 month ago)
 - [magpie-community/plugins](https://github.com/magpie-community/plugins) - Community-maintained OpenCode provider plugins for coding-plan subscriptions (work in OpenCode and magpie) (1 month ago)
 - [laojianzi/omarchy-hosts-plugin](https://github.com/laojianzi/omarchy-hosts-plugin) - Native, keyboard-first /etc/hosts profile manager for Omarchy 4 (3 months ago)
@@ -20,17 +20,17 @@ I'm Jeff, a gopher.
 
 #### 🔭 Latest releases I've contributed to
 
-- [huacnlee/noop](https://github.com/huacnlee/noop) ([v1.2.2](https://github.com/huacnlee/noop/releases/tag/v1.2.2), today) - Your own AI team, so your day can be a no-op.
-- [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v0.12.0](https://github.com/longbridge/gpui-kit/releases/tag/v0.12.0), 3 days ago) - Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
-- [laojianzi/ghostty-monterey](https://github.com/laojianzi/ghostty-monterey) ([v1.4.0-monterey.2](https://github.com/laojianzi/ghostty-monterey/releases/tag/v1.4.0-monterey.2), 2 weeks ago) - build release for macOS monterey (version 12)
+- [huacnlee/noop](https://github.com/huacnlee/noop) ([v1.2.2](https://github.com/huacnlee/noop/releases/tag/v1.2.2), 1 day ago) - Your own AI team, so your day can be a no-op.
+- [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v0.12.0](https://github.com/longbridge/gpui-kit/releases/tag/v0.12.0), 4 days ago) - Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
+- [laojianzi/ghostty-monterey](https://github.com/laojianzi/ghostty-monterey) ([v1.4.0-monterey.2](https://github.com/laojianzi/ghostty-monterey/releases/tag/v1.4.0-monterey.2), 3 weeks ago) - build release for macOS monterey (version 12)
 - [laojianzi/omarchy-hosts-plugin](https://github.com/laojianzi/omarchy-hosts-plugin) ([v1.0.1](https://github.com/laojianzi/omarchy-hosts-plugin/releases/tag/v1.0.1), 3 months ago) - Native, keyboard-first /etc/hosts profile manager for Omarchy 4
 - [laojianzi/openclaw-weixin-mirror](https://github.com/laojianzi/openclaw-weixin-mirror) ([2.1.6](https://github.com/laojianzi/openclaw-weixin-mirror/releases/tag/2.1.6), 8 months ago) - @tencent-weixin/openclaw-weixin mirror, with version diff and release note
 
 #### 🔨 My recent Pull Requests
 
-- [[Docs] 执行器配置复审与证据交接 (#44)](https://github.com/laojianzi/noop/pull/53) on [laojianzi/noop](https://github.com/laojianzi/noop) (1 week ago)
-- [Run login-free Codex MCP config acceptance in Linux CI](https://github.com/laojianzi/noop/pull/52) on [laojianzi/noop](https://github.com/laojianzi/noop) (1 week ago)
-- [[CI] 按上传制品 ID 校验 Linux 验收证据](https://github.com/laojianzi/noop/pull/51) on [laojianzi/noop](https://github.com/laojianzi/noop) (1 week ago)
+- [[Docs] 执行器配置复审与证据交接 (#44)](https://github.com/laojianzi/noop/pull/53) on [laojianzi/noop](https://github.com/laojianzi/noop) (2 weeks ago)
+- [Run login-free Codex MCP config acceptance in Linux CI](https://github.com/laojianzi/noop/pull/52) on [laojianzi/noop](https://github.com/laojianzi/noop) (2 weeks ago)
+- [[CI] 按上传制品 ID 校验 Linux 验收证据](https://github.com/laojianzi/noop/pull/51) on [laojianzi/noop](https://github.com/laojianzi/noop) (2 weeks ago)
 - [Configure reasoning effort for Claude Code and Codex](https://github.com/laojianzi/noop/pull/50) on [laojianzi/noop](https://github.com/laojianzi/noop) (2 weeks ago)
 - [Run Web executor acceptance in Linux coordinator CI](https://github.com/laojianzi/noop/pull/45) on [laojianzi/noop](https://github.com/laojianzi/noop) (2 weeks ago)
 
@@ -40,8 +40,8 @@ I'm Jeff, a gopher.
 
 #### ⭐ Recent Stars
 
-- [longbridge/nsh-longbridge](https://github.com/longbridge/nsh-longbridge) - A component library for NSH (Native Shell) apps: one Rust implementation for TSX and Rust apps, with a neutral look customizable through design tokens. (1 day ago)
-- [botiverse/bottega](https://github.com/botiverse/bottega) - An AI agent whose state lives in apps, not in its context: the context is a screen of app windows, rebuilt from them at will, so it never needs compressing. (2 days ago)
+- [longbridge/nsh-longbridge](https://github.com/longbridge/nsh-longbridge) - A component library for NSH (Native Shell) apps: one Rust implementation for TSX and Rust apps, with a neutral look customizable through design tokens. (2 days ago)
+- [botiverse/bottega](https://github.com/botiverse/bottega) - An AI agent whose state lives in apps, not in its context: the context is a screen of app windows, rebuilt from them at will, so it never needs compressing. (3 days ago)
 - [mattpocock/cookout](https://github.com/mattpocock/cookout) -  (1 week ago)
 - [yuchanns/MikuTV](https://github.com/yuchanns/MikuTV) - A native Apple TV video client built around an extensible plugin architecture. (1 week ago)
 - [maragudk/goqite](https://github.com/maragudk/goqite) - Go queue library built on SQLite and inspired by AWS SQS. (1 week ago)
