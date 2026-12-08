@@ -20,8 +20,8 @@ I'm Jeff, a gopher.
 
 #### 🔭 Latest releases I've contributed to
 
+- [huacnlee/noop](https://github.com/huacnlee/noop) ([v1.2.13](https://github.com/huacnlee/noop/releases/tag/v1.2.13), today) - Your own AI team, so your day can be a no-op.
 - [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v0.13.0](https://github.com/longbridge/gpui-kit/releases/tag/v0.13.0), 1 day ago) - Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
-- [huacnlee/noop](https://github.com/huacnlee/noop) ([v1.2.12](https://github.com/huacnlee/noop/releases/tag/v1.2.12), 1 day ago) - Your own AI team, so your day can be a no-op.
 - [laojianzi/ghostty-monterey](https://github.com/laojianzi/ghostty-monterey) ([v1.4.0-monterey.2](https://github.com/laojianzi/ghostty-monterey/releases/tag/v1.4.0-monterey.2), 3 weeks ago) - build release for macOS monterey (version 12)
 - [laojianzi/omarchy-hosts-plugin](https://github.com/laojianzi/omarchy-hosts-plugin) ([v1.0.1](https://github.com/laojianzi/omarchy-hosts-plugin/releases/tag/v1.0.1), 3 months ago) - Native, keyboard-first /etc/hosts profile manager for Omarchy 4
 - [laojianzi/openclaw-weixin-mirror](https://github.com/laojianzi/openclaw-weixin-mirror) ([2.1.6](https://github.com/laojianzi/openclaw-weixin-mirror/releases/tag/2.1.6), 8 months ago) - @tencent-weixin/openclaw-weixin mirror, with version diff and release note
