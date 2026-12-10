@@ -20,8 +20,8 @@ I'm Jeff, a gopher.
 
 #### 🔭 Latest releases I've contributed to
 
-- [huacnlee/noop](https://github.com/huacnlee/noop) ([v1.2.13](https://github.com/huacnlee/noop/releases/tag/v1.2.13), 1 day ago) - Your own AI team, so your day can be a no-op.
-- [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v0.13.0](https://github.com/longbridge/gpui-kit/releases/tag/v0.13.0), 2 days ago) - Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
+- [huacnlee/noop](https://github.com/huacnlee/noop) ([v1.2.13](https://github.com/huacnlee/noop/releases/tag/v1.2.13), 2 days ago) - Your own AI team, so your day can be a no-op.
+- [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v0.13.0](https://github.com/longbridge/gpui-kit/releases/tag/v0.13.0), 3 days ago) - Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
 - [laojianzi/ghostty-monterey](https://github.com/laojianzi/ghostty-monterey) ([v1.4.0-monterey.2](https://github.com/laojianzi/ghostty-monterey/releases/tag/v1.4.0-monterey.2), 3 weeks ago) - build release for macOS monterey (version 12)
 - [laojianzi/omarchy-hosts-plugin](https://github.com/laojianzi/omarchy-hosts-plugin) ([v1.0.1](https://github.com/laojianzi/omarchy-hosts-plugin/releases/tag/v1.0.1), 3 months ago) - Native, keyboard-first /etc/hosts profile manager for Omarchy 4
 - [laojianzi/openclaw-weixin-mirror](https://github.com/laojianzi/openclaw-weixin-mirror) ([2.1.6](https://github.com/laojianzi/openclaw-weixin-mirror/releases/tag/2.1.6), 8 months ago) - @tencent-weixin/openclaw-weixin mirror, with version diff and release note
@@ -31,8 +31,8 @@ I'm Jeff, a gopher.
 - [[Docs] 执行器配置复审与证据交接 (#44)](https://github.com/laojianzi/noop/pull/53) on [laojianzi/noop](https://github.com/laojianzi/noop) (2 weeks ago)
 - [Run login-free Codex MCP config acceptance in Linux CI](https://github.com/laojianzi/noop/pull/52) on [laojianzi/noop](https://github.com/laojianzi/noop) (2 weeks ago)
 - [[CI] 按上传制品 ID 校验 Linux 验收证据](https://github.com/laojianzi/noop/pull/51) on [laojianzi/noop](https://github.com/laojianzi/noop) (2 weeks ago)
-- [Configure reasoning effort for Claude Code and Codex](https://github.com/laojianzi/noop/pull/50) on [laojianzi/noop](https://github.com/laojianzi/noop) (2 weeks ago)
-- [Run Web executor acceptance in Linux coordinator CI](https://github.com/laojianzi/noop/pull/45) on [laojianzi/noop](https://github.com/laojianzi/noop) (2 weeks ago)
+- [Configure reasoning effort for Claude Code and Codex](https://github.com/laojianzi/noop/pull/50) on [laojianzi/noop](https://github.com/laojianzi/noop) (3 weeks ago)
+- [Run Web executor acceptance in Linux coordinator CI](https://github.com/laojianzi/noop/pull/45) on [laojianzi/noop](https://github.com/laojianzi/noop) (3 weeks ago)
 
 #### 📓 Gists I wrote
 
@@ -40,11 +40,11 @@ I'm Jeff, a gopher.
 
 #### ⭐ Recent Stars
 
-- [anomalyco/rune](https://github.com/anomalyco/rune) - Rune: Native UI framework (today)
-- [skyzh/taskboard](https://github.com/skyzh/taskboard) - Self-hosted work board for people and coding agents. Share goals, checkpoints and decisions via the web, CLI, HTTP API or MCP. (2 days ago)
+- [anomalyco/rune](https://github.com/anomalyco/rune) - Rune: Native UI framework (1 day ago)
+- [skyzh/taskboard](https://github.com/skyzh/taskboard) - Self-hosted work board for people and coding agents. Share goals, checkpoints and decisions via the web, CLI, HTTP API or MCP. (3 days ago)
 - [longbridge/nsh-longbridge](https://github.com/longbridge/nsh-longbridge) - A component library for NSH (Native Shell) apps: one Rust implementation for TSX and Rust apps, with a neutral look customizable through design tokens. (1 week ago)
 - [botiverse/bottega](https://github.com/botiverse/bottega) - An AI agent whose state lives in apps, not in its context: the context is a screen of app windows, rebuilt from them at will, so it never needs compressing. (1 week ago)
-- [mattpocock/cookout](https://github.com/mattpocock/cookout) -  (1 week ago)
+- [mattpocock/cookout](https://github.com/mattpocock/cookout) -  (2 weeks ago)
 
 #### 👯 Check out some of my recent followers
 
