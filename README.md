@@ -20,8 +20,8 @@ I'm Jeff, a gopher.
 
 #### 🔭 Latest releases I've contributed to
 
-- [huacnlee/noop](https://github.com/huacnlee/noop) ([v1.2.13](https://github.com/huacnlee/noop/releases/tag/v1.2.13), 3 days ago) - Your own AI team, so your day can be a no-op.
-- [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v0.13.0](https://github.com/longbridge/gpui-kit/releases/tag/v0.13.0), 4 days ago) - Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
+- [huacnlee/noop](https://github.com/huacnlee/noop) ([v1.2.13](https://github.com/huacnlee/noop/releases/tag/v1.2.13), 4 days ago) - Your own AI team, so your day can be a no-op.
+- [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v0.13.0](https://github.com/longbridge/gpui-kit/releases/tag/v0.13.0), 5 days ago) - Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
 - [laojianzi/ghostty-monterey](https://github.com/laojianzi/ghostty-monterey) ([v1.4.0-monterey.2](https://github.com/laojianzi/ghostty-monterey/releases/tag/v1.4.0-monterey.2), 4 weeks ago) - build release for macOS monterey (version 12)
 - [laojianzi/omarchy-hosts-plugin](https://github.com/laojianzi/omarchy-hosts-plugin) ([v1.0.1](https://github.com/laojianzi/omarchy-hosts-plugin/releases/tag/v1.0.1), 3 months ago) - Native, keyboard-first /etc/hosts profile manager for Omarchy 4
 - [laojianzi/openclaw-weixin-mirror](https://github.com/laojianzi/openclaw-weixin-mirror) ([2.1.6](https://github.com/laojianzi/openclaw-weixin-mirror/releases/tag/2.1.6), 8 months ago) - @tencent-weixin/openclaw-weixin mirror, with version diff and release note
@@ -40,9 +40,9 @@ I'm Jeff, a gopher.
 
 #### ⭐ Recent Stars
 
-- [egoist/motionscript](https://github.com/egoist/motionscript) - MotionScript (mos) — Zero-dependency CLI for rendering programmatic videos from JS/TS/JSX/TSX using moejs and MyGo&#39;s GPU render plugin (1 day ago)
-- [anomalyco/rune](https://github.com/anomalyco/rune) - Rune: Native UI framework (2 days ago)
-- [skyzh/taskboard](https://github.com/skyzh/taskboard) - Self-hosted work board for people and coding agents. Share goals, checkpoints and decisions via the web, CLI, HTTP API or MCP. (4 days ago)
+- [egoist/motionscript](https://github.com/egoist/motionscript) - MotionScript (mos) — Zero-dependency CLI for rendering programmatic videos from JS/TS/JSX/TSX using moejs and MyGo&#39;s GPU render plugin (2 days ago)
+- [anomalyco/rune](https://github.com/anomalyco/rune) - Rune: Native UI framework (3 days ago)
+- [skyzh/taskboard](https://github.com/skyzh/taskboard) - Self-hosted work board for people and coding agents. Share goals, checkpoints and decisions via the web, CLI, HTTP API or MCP. (5 days ago)
 - [longbridge/nsh-longbridge](https://github.com/longbridge/nsh-longbridge) - A component library for NSH (Native Shell) apps: one Rust implementation for TSX and Rust apps, with a neutral look customizable through design tokens. (1 week ago)
 - [botiverse/bottega](https://github.com/botiverse/bottega) - An AI agent whose state lives in apps, not in its context: the context is a screen of app windows, rebuilt from them at will, so it never needs compressing. (1 week ago)
 
