@@ -48,11 +48,11 @@ I'm Jeff, a gopher.
 
 #### 👯 Check out some of my recent followers
 
-- [Ali-hey-0](https://github.com/Ali-hey-0)
 - [kpopdev](https://github.com/kpopdev)
 - [a4hmad1](https://github.com/a4hmad1)
 - [Dvurechensky](https://github.com/Dvurechensky)
 - [ziarmalaman](https://github.com/ziarmalaman)
+- [DARKANGEL689](https://github.com/DARKANGEL689)
 
 #### 📫 How to reach me
 
