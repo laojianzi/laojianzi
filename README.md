@@ -7,7 +7,7 @@ I'm Jeff, a gopher.
 - [huacnlee/noop](https://github.com/huacnlee/noop) - Your own AI team, so your day can be a no-op. (1 month ago)
 - [laojianzi/ghostty-monterey](https://github.com/laojianzi/ghostty-monterey) - build release for macOS monterey (version 12) (1 month ago)
 - [laojianzi/aster](https://github.com/laojianzi/aster) -  (1 month ago)
-- [magpie-community/plugins](https://github.com/magpie-community/plugins) - Community-maintained OpenCode provider plugins for coding-plan subscriptions (work in OpenCode and magpie) (2 months ago)
+- [magpie-community/plugins](https://github.com/magpie-community/plugins) - Plugins magpie&#39;s maintainers look after. Yours doesn&#39;t need to come here: keep it in your own repo and tag it magpie-plugin. 插件不用提交到这里，给你自己的仓库打上 magpie-plugin topic 即可。 (2 months ago)
 - [laojianzi/omarchy-hosts-plugin](https://github.com/laojianzi/omarchy-hosts-plugin) - Native, keyboard-first /etc/hosts profile manager for Omarchy 4 (3 months ago)
 
 #### 🌱 My latest projects
@@ -48,11 +48,11 @@ I'm Jeff, a gopher.
 
 #### 👯 Check out some of my recent followers
 
-- [kpopdev](https://github.com/kpopdev)
 - [a4hmad1](https://github.com/a4hmad1)
 - [Dvurechensky](https://github.com/Dvurechensky)
 - [ziarmalaman](https://github.com/ziarmalaman)
 - [DARKANGEL689](https://github.com/DARKANGEL689)
+- [cbw5803](https://github.com/cbw5803)
 
 #### 📫 How to reach me
 
